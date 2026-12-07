@@ -1,0 +1,17 @@
+{
+  "network": "X Layer mainnet",
+  "chainId": 196,
+  "txHash": "0x7c5ed39a458a2ba69f2e1cde19949c053e5ff4b525e15899ea01a417eb29fa81",
+  "blockNumber": "77910865",
+  "token": {
+    "symbol": "USDG",
+    "address": "0x4ae46a509f6b1d9056937ba4500cb143933d2dc8",
+    "amount": "199.900876"
+  },
+  "tapeout": {
+    "processor": "0x839bdD6fa7A66416A609A735e11DE5411B98574e",
+    "circuitId": "1",
+    "receiver": { "input": "0x00", "output": "0x00", "status": "match" },
+    "sender": { "input": "0x02", "output": "0x01", "status": "mismatch" }
+  }
+}

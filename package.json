@@ -1,0 +1,24 @@
+{
+  "name": "bounty-tapeout-demo",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Minimal read-only reproduction of TapeOut-assisted delivery-role verification on X Layer mainnet",
+  "type": "module",
+  "scripts": {
+    "verify": "tsx src/run.ts",
+    "test": "tsx --test test/verify.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "viem": "^2.58.10"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
